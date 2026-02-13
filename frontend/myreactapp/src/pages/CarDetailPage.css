@@ -1,0 +1,223 @@
+/* CarDetailPage.css */
+.car-detail-page {
+  background-color: #f0f2f5; /* Consistent with BuyCarPage */
+  min-height: 100vh;
+  padding-bottom: 50px; /* Add some padding at the bottom */
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.car-detail-page .container {
+  max-width: 1200px; /* Max width for content */
+}
+
+/* Go Back Button */
+.car-detail-page .btn-outline-dark {
+  border-color: #ced4da;
+  color: #495057;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  padding: 0.6rem 1.5rem;
+}
+
+.car-detail-page .btn-outline-dark:hover {
+  background-color: #e9ecef;
+  color: #343a40;
+  border-color: #adb5bd;
+  transform: translateX(-5px); /* Subtle slide effect */
+}
+
+/* Main Car Detail Card */
+.car-detail-page .card {
+  border-radius: 12px;
+  overflow: hidden; /* Ensures rounded corners are respected */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* More prominent shadow */
+  background-color: #fff;
+}
+
+/* Image Container for Aspect Ratio */
+.car-image-container {
+  width: 100%;
+  padding-top: 60%; /* 16:9 aspect ratio (height is 60% of width) */
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px; /* Match card radius for inner elements */
+  background-color: #e9ecef; /* Placeholder */
+}
+
+.car-detail-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures image covers the area */
+  object-position: center; /* Centers the image */
+  border-radius: 8px; /* Ensure image itself has border-radius */
+  transition: transform 0.3s ease; /* For potential hover effects on image */
+}
+
+/* Text Details Section */
+.car-detail-info {
+  padding: 2.5rem; /* More padding for details */
+}
+
+.car-detail-info h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #343a40;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.car-detail-info h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #E03A3E; /* Accent color for price */
+  margin-bottom: 1.5rem;
+}
+
+.car-detail-info hr {
+  border-top: 2px solid #e9ecef; /* Thicker, softer HR */
+  margin: 2rem 0;
+}
+
+/* Specific Details Grid (Table-like presentation) */
+.car-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Responsive 2-column on larger screens */
+  gap: 15px 30px; /* Vertical and horizontal gap */
+  margin-bottom: 2rem;
+}
+
+.car-spec-item {
+  display: flex;
+  align-items: center; /* Vertically align icon and text */
+  font-size: 1.05rem;
+  color: #495057;
+  font-weight: 500;
+}
+
+.car-spec-item .icon {
+  color: #E03A3E; /* Accent color for icons */
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.car-spec-item span {
+    font-weight: 400; /* Value is lighter */
+    color: #6c757d;
+    margin-left: 5px; /* Space between label and value */
+}
+
+.car-detail-info .lead {
+  font-size: 1.15rem;
+  color: #555;
+  line-height: 1.8;
+  margin-top: 1.5rem;
+}
+
+/* Contact Seller Button */
+.car-detail-info .btn-danger {
+  background-color: #E03A3E;
+  border-color: #E03A3E;
+  font-weight: 600;
+  padding: 1rem 2.5rem;
+  font-size: 1.15rem;
+  box-shadow: 0 6px 15px rgba(224, 58, 62, 0.3); /* Stronger shadow */
+  transition: all 0.3s ease;
+}
+
+.car-detail-info .btn-danger:hover {
+  background-color: #c02d31;
+  border-color: #c02d31;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(224, 58, 62, 0.4);
+}
+
+/* Modal Styling */
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+  border-bottom: none;
+  padding: 1.5rem 2rem 0.5rem;
+}
+
+.modal-title {
+  font-weight: 700;
+  color: #343a40;
+  font-size: 1.8rem;
+}
+
+.modal-body {
+  padding: 1.5rem 2rem 2rem;
+}
+
+.modal-body .form-label {
+  font-weight: 600;
+  color: #495057;
+}
+
+.modal-body .form-control {
+  border-radius: 8px;
+  border-color: #dee2e6;
+  padding: 0.8rem 1rem;
+}
+
+.modal-body .form-control:focus {
+  border-color: #E03A3E;
+  box-shadow: 0 0 0 0.25rem rgba(224, 58, 62, 0.25);
+}
+
+.modal-body .btn-danger {
+  font-weight: 600;
+  padding: 0.8rem 1rem;
+  background-color: #E03A3E;
+  border-color: #E03A3E;
+  box-shadow: none;
+}
+
+.modal-body .btn-danger:hover {
+    background-color: #c02d31;
+    border-color: #c02d31;
+    transform: none; /* No vertical transform on modal button */
+    box-shadow: none;
+}
+
+.modal-body .alert {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.modal-body .alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border-color: #c3e6cb;
+}
+
+.modal-body .alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-color: #f5c6cb;
+}
+
+/* Spinner and Not Found messages */
+.car-detail-page .spinner-border {
+  color: #E03A3E !important;
+}
+
+.car-detail-page h3 {
+  color: #E03A3E;
+  font-weight: 700;
+}
+
+.car-spec-item .icon {
+  color: #E03A3E !important; /* Ensures the color is applied */
+  margin-right: 10px;
+  font-size: 1.5rem !important; /* Make it a bit larger to ensure visibility */
+  display: inline-block !important; /* Ensure it's not hidden by display: none */
+  width: auto !important; /* Prevent it from collapsing to 0 width */
+  height: auto !important; /* Prevent it from collapsing to 0 height */
+}

@@ -1,0 +1,226 @@
+/* BuyCarPage.css */
+.buy-car-page {
+  background-color: #f0f2f5; /* Lighter, modern background */
+  min-height: 100vh;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; /* Modern font stack */
+}
+
+h2 {
+  font-weight: 700;
+  color: #343a40;
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 60px; /* Underline effect */
+  height: 4px;
+  background-color: #E03A3E; /* Accent color */
+  border-radius: 2px;
+}
+
+/* Budget buttons */
+.buy-car-page .btn-outline-dark {
+  border-color: #ced4da;
+  color: #495057;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.buy-car-page .btn-outline-dark:hover {
+  background-color: #e9ecef;
+  color: #343a40;
+  border-color: #adb5bd;
+}
+
+.buy-car-page .btn-dark {
+  background-color: #E03A3E; /* Active color */
+  border-color: #E03A3E;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(224, 58, 62, 0.2);
+}
+
+.buy-car-page .btn-dark:hover {
+  background-color: #c02d31;
+  border-color: #c02d31;
+}
+
+
+/* Brand Logo Grid */
+.brand-logo-grid {
+    /* Adjust columns for better responsiveness */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center items when they don't fill a row */
+    gap: 15px; /* Spacing between logo cards */
+}
+
+.brand-logo-grid .col {
+    flex: 0 0 auto; /* Resetting bootstrap column flex properties */
+    padding: 0; /* Remove default padding for custom gap */
+    width: auto; /* Allow content to determine width for small screens */
+    max-width: 120px; /* Max width for each logo card */
+    min-width: 90px;
+}
+
+
+/* Responsive adjustments for brand logos */
+@media (min-width: 576px) {
+  .brand-logo-grid .col-sm-3 {
+    max-width: 120px;
+    flex-basis: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .brand-logo-grid .col-md-2 {
+    max-width: 120px;
+    flex-basis: auto;
+  }
+}
+
+@media (min-width: 992px) {
+  .brand-logo-grid .col-lg-1 {
+    max-width: 120px;
+    flex-basis: auto;
+  }
+}
+
+.brand-logo-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    background-color: #fff;
+    border: 1px solid #e0e0e0; /* Softer border */
+    border-radius: 8px; /* Slightly more rounded corners */
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* Lighter shadow */
+}
+
+.brand-logo-card:hover {
+    transform: translateY(-7px); /* Slightly increased lift */
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12) !important; /* More prominent shadow on hover */
+    border-color: #E03A3E; /* Highlight border on hover */
+}
+
+.brand-logo-card.active-brand {
+    border: 3px solid #E03A3E; /* Thicker, more prominent active border */
+    transform: translateY(-7px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12) !important;
+    background-color: #fff5f5; /* Slight background tint for active */
+}
+
+.brand-logo-card img {
+    max-width: 80px; /* Constrain logo image size */
+    height: auto;
+    display: block; /* Remove extra space below image */
+    margin-bottom: 0.5rem;
+}
+
+.brand-logo-card p {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #495057;
+  text-align: center;
+}
+
+/* Fix for the car list grid alignment */
+.car-list-grid {
+    /* Use gap for consistent spacing instead of negative margins */
+    display: grid; /* Change to CSS Grid for better control */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Responsive columns */
+    gap: 25px; /* Spacing between car cards */
+}
+
+/* Clear Filters button */
+.buy-car-page .btn-outline-secondary {
+  border-color: #adb5bd;
+  color: #6c757d;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.buy-car-page .btn-outline-secondary:hover {
+  background-color: #e9ecef;
+  color: #495057;
+  border-color: #90979e;
+}
+
+/* No cars found message */
+.text-center.my-5 h4 {
+  color: #E03A3E;
+  font-weight: 700;
+}
+
+.text-center.my-5 p {
+  color: #6c757d;
+}
+
+/* Spinner */
+.spinner-border {
+  color: #E03A3E !important;
+}
+
+.text-center .mt-3 {
+  color: #E03A3E;
+  font-weight: 600;
+}
+
+/* ... existing code ... */
+
+/* No cars found message */
+.no-cars-found {
+  background-color: #ffffff;
+  border: 1px solid #ffebe6;
+  color: #6c757d;
+  max-width: 500px;
+  margin: 50px auto; /* Center the box */
+}
+
+.no-cars-found .no-cars-icon {
+  font-size: 4rem; /* Larger icon */
+  color: #E03A3E; /* Accent color for the icon */
+  margin-bottom: 1rem;
+}
+
+.no-cars-found h4 {
+  color: #E03A3E;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.no-cars-found p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.no-cars-found .btn-danger {
+  background-color: #E03A3E;
+  border-color: #E03A3E;
+  font-weight: 600;
+}
+
+.no-cars-found .btn-danger:hover {
+  background-color: #c02d31;
+  border-color: #c02d31;
+}
+
+/* Spinner */
+.spinner-border {
+  color: #E03A3E !important;
+}
+
+.text-center .mt-3 {
+  color: #E03A3E;
+  font-weight: 600;
+}

@@ -1,0 +1,132 @@
+/* Hero Section styling with animations */
+.hero-section {
+  position: relative;
+  height: 90vh; /* Make it a large part of the viewport */
+  /* background-image: url("D:\Images\35902.jpg"); */
+   /* Replace with your image */
+  background-repeat: no-repeat;
+  background-size: cover; /* Cover the entire section */
+  background-position: center;
+  background-attachment: fixed; /* Parallax effect */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  overflow: hidden; /* Hide anything that goes outside */
+  background-color: white;
+}
+
+/* Dark, semi-transparent overlay */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+/* Custom styling for the hero section elements */
+.hero-headline {
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  letter-spacing: 2px;
+  animation: fadeInDown 1s ease-out; /* Animation */
+}
+
+.hero-tagline {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+  animation: fadeInUp 1s ease-out 0.5s; /* Delayed animation */
+  animation-fill-mode: forwards;
+}
+
+/* Custom Search form styling */
+.hero-search-form {
+  position: relative;
+  max-width: 700px;
+  margin-top: 30px;
+  margin-left: 100px;
+  animation: zoomIn 1s ease-out 1s; /* Delayed animation */
+  animation-fill-mode: forwards;
+}
+
+.search-input {
+  background-color: rgba(255, 255, 255, 0.95);
+  border: none;
+  border-radius: 50px;
+  height: 55px;
+  padding: 0 25px;
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+.search-input::placeholder {
+  color: #666;
+}
+
+.search-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(224, 58, 62, 0.5);
+  background-color: #fff;
+}
+
+.search-button {
+  background-color: #E03A3E; /* Red accent color */
+  border-color: #E03A3E;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 50px;
+  height: 55px;
+  padding: 0 40px;
+  transition: all 0.3s ease;
+  transform: scale(1);
+  position: absolute;
+  right: 0;
+}
+
+/* Hover and active animations */
+.search-button:hover {
+  background-color: #c93336;
+  border-color: #c93336;
+  transform: scale(1.05); /* Slight grow effect */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Simple keyframe animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* I've used the !important rule in some places to ensure that the custom styles override Bootstrap's defaults. 
+This gives us more control over the final look. */

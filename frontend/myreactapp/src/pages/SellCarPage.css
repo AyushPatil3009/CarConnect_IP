@@ -1,0 +1,219 @@
+/* SellCarPage.css */
+
+/* Hero Section */
+.sell-car-hero {
+    background: linear-gradient(135deg, #FF6B6B, #EE4E4E); /* Vibrant red gradient */
+    padding: 80px 0;
+    margin-bottom: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.sell-car-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.sell-car-hero p {
+    font-size: 1.25rem;
+    opacity: 0.9;
+}
+
+/* Main Container and Form Card */
+.sell-car-container {
+    /* Keeping background light or minimal for content readability */
+    /* background-color: #f8f9fa; */
+}
+
+.sell-car-form {
+    background-color: #fff;
+    border-radius: 15px !important; /* Rounded corners for modern look */
+    max-width: 900px; /* Slightly wider for better form layout */
+    margin: auto;
+    padding: 40px !important; /* Increased padding */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); /* Stronger shadow */
+    overflow: hidden; /* For animations */
+}
+
+/* Step Content Animation */
+/* animate.css can be used here. If not using a library, use the keyframes provided below. */
+.step-content {
+    animation: fadeIn 0.6s ease-out; /* Adjusted animation duration */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Progress Bar */
+.sell-car-progress-bar .progress-bar {
+    background-color: #FF6B6B; /* Match accent color */
+    border-radius: 5px;
+}
+
+.sell-car-progress-bar {
+    height: 15px; /* Thicker progress bar */
+    border-radius: 10px;
+    background-color: #e9ecef; /* Lighter background for unprogressed part */
+}
+
+/* Form Styling */
+.sell-car-form .form-label {
+    font-weight: 600;
+    color: #343a40;
+    margin-bottom: 0.5rem;
+}
+
+.sell-car-form .form-control,
+.sell-car-form .form-select {
+    border-radius: 0.5rem; /* Slightly rounded inputs */
+    padding: 0.75rem 1rem; /* Comfortable padding */
+    border: 1px solid #ced4da;
+    transition: all 0.3s ease;
+}
+
+.sell-car-form .form-control:focus,
+.sell-car-form .form-select:focus {
+    border-color: #FF6B6B;
+    box-shadow: 0 0 0 0.25rem rgba(255, 107, 107, 0.25);
+}
+
+/* Buttons */
+.custom-button {
+    background-color: #FF6B6B;
+    border-color: #FF6B6B;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.custom-button:hover:not(:disabled) {
+    background-color: #EE4E4E;
+    border-color: #EE4E4E;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);
+}
+
+.custom-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.custom-button-outline {
+    border-color: #6c757d; /* Secondary color */
+    color: #6c757d;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.custom-button-outline:hover:not(:disabled) {
+    background-color: #6c757d;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(108, 117, 125, 0.3);
+}
+
+/* Image Preview */
+.image-preview-container {
+    max-width: 400px; /* Max width for preview */
+    margin: 1.5rem auto; /* Center it */
+    text-align: center;
+    border: 1px dashed #FF6B6B; /* Accent dashed border */
+    padding: 1rem;
+    border-radius: 8px;
+}
+.image-preview-container img {
+    max-height: 250px; /* Increased max height */
+    object-fit: contain; /* Ensures entire image is visible */
+    width: 100%;
+}
+
+/* Summary Section */
+.summary-section {
+    background-color: #f8f9fa; /* Light background */
+    border-left: 5px solid #FF6B6B !important; /* Red accent bar, !important to override if needed */
+    padding: 1.5rem; /* Consistent padding */
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.summary-section p {
+    margin-bottom: 0.5rem;
+    font-size: 1.05rem;
+}
+
+.summary-section p strong {
+    color: #343a40;
+}
+
+/* Unauthorized Access Card */
+.sell-car-unauthorized {
+    min-height: 70vh;
+    padding: 3rem 0;
+}
+.sell-car-unauthorized .card {
+    border: none;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+.sell-car-unauthorized .card h3 {
+    color: #343a40;
+}
+.sell-car-unauthorized .card .btn {
+    font-weight: bold;
+    padding: 0.6rem 1.8rem;
+}
+
+/* General Alert Styles */
+.alert {
+    border-radius: 0.75rem;
+    font-weight: 500;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767.98px) {
+    .sell-car-hero {
+        padding: 60px 0;
+    }
+    .sell-car-hero h1 {
+        font-size: 2.5rem;
+    }
+    .sell-car-hero p {
+        font-size: 1rem;
+    }
+    .sell-car-form {
+        padding: 20px !important;
+    }
+}
+
+/* SellCarPage.css */
+.sell-car-form {
+  background-color: #fff;
+  border-radius: 10px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.sell-car-container{
+  background-color: #f8f9fa;
+  background: linear-gradient(135deg, #f8f9fa 0%, #88a5c2 100%);
+} 
+
+
+.auth-container, .sell-car-form {
+    background-color: #f8f9fa;
+}
+
+.summary-section {
+  border-left: 5px solid #E03A3E; /* Red accent bar */
+}
+
+/* Add custom animations for a polished look */
+.sell-car-form > div {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

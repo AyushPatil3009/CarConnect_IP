@@ -1,0 +1,13 @@
+# --- Django (Backend) Ignores ---
+__pycache__/
+*.py[cod]
+*venv/
+*env/
+db.sqlite3
+.env
+
+# --- React (Frontend) Ignores ---
+node_modules/
+build/
+.DS_Store
+package-lock.json

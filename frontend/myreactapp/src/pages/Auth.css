@@ -1,0 +1,9 @@
+/* Auth.css */
+.auth-container {
+    height: 100vh;
+}
+
+.auth-card {
+    max-width: 450px;
+    width: 100%;
+}

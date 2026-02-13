@@ -1,0 +1,35 @@
+/* WhyChooseUs.css */
+.why-choose-us {
+  background-color: #f8f9fa; /* A light background to make cards stand out */
+}
+
+.why-us-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.why-us-card:hover {
+  transform: translateY(-10px); /* Lifts the card on hover */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Adds a stronger shadow */
+}
+
+.card-icon {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 50%;
+  border: 2px solid #E03A3E; /* Red border matching theme */
+  transition: all 0.3s ease;
+}
+
+.why-us-card:hover .card-icon {
+  background-color: #E03A3E;
+  transform: scale(1.1);
+}
+
+.why-us-card:hover .card-icon svg {
+  color: #fff !important; /* Change icon color on hover */
+}

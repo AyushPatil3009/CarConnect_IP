@@ -1,0 +1,17 @@
+/* Footer.css */
+.footer-link {
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #E03A3E !important; /* Red hover color */
+}
+
+.footer-icon-link {
+  transition: transform 0.3s ease;
+}
+
+.footer-icon-link:hover {
+  color: #E03A3E !important;
+  transform: translateY(-5px); /* Lifts the icon on hover */
+}

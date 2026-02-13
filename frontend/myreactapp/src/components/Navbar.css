@@ -1,0 +1,145 @@
+/* AppNavbar.css */
+
+.app-navbar {
+    background: linear-gradient(90deg, #222222, #333333); /* Subtle dark gradient */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    padding: 0.75rem 0; /* Slightly more vertical padding */
+}
+
+.app-navbar .navbar-brand {
+    font-size: 1.75rem; /* Default brand font size */
+    font-weight: bold;
+    color: #fff !important; /* Ensure brand text is white */
+}
+
+.app-logo {
+    /* No specific styles needed here beyond what Bootstrap provides if you are happy with current size */
+}
+
+.navbar-brand-text {
+    color: white;
+    margin: 0;
+    font-family: 'Arial', sans-serif; /* Keep your specific font if desired */
+    /* Adjust font size for responsiveness if needed */
+    font-size: 1.5rem; /* Default size for brand text */
+}
+
+/* Custom Nav Link Styling */
+.app-nav-links .nav-link-custom {
+    color: #f8f9fa !important; /* Off-white for links */
+    font-weight: 500;
+    position: relative;
+    padding: 0.5rem 1rem; /* Adjust padding for links */
+    transition: color 0.3s ease; /* Removed transform */
+}
+
+.app-nav-links .nav-link-custom:hover {
+    color: #FF6B6B !important; /* Accent color on hover */
+    /* Removed: transform: translateY(-2px); */
+}
+
+/* Underline effect on hover for nav links */
+.app-nav-links .nav-link-custom::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: #FF6B6B; /* Accent color for underline */
+    transition: all 0.3s ease-out;
+    transform: translateX(-50%);
+}
+
+.app-nav-links .nav-link-custom:hover::after {
+    width: calc(100% - 20px); /* Adjust width to leave some space at ends */
+}
+
+/* Active link styling - this will make the line appear when the page is active */
+.app-nav-links .nav-link-custom.active {
+    color: #FF6B6B !important; /* Keep active link text color */
+    font-weight: bold;
+}
+.app-nav-links .nav-link-custom.active::after {
+    width: calc(100% - 20px); /* Permanent underline for active link */
+}
+
+
+/* User Info (icon + username) */
+.user-info {
+    font-weight: 600;
+}
+
+.user-info .svg-inline--fa { /* FontAwesome icon */
+    color: #FFC0CB; /* Lighter accent for user icon */
+}
+
+/* Custom Button Styling */
+.custom-login-btn {
+    background-color: #FF6B6B;
+    border-color: #FF6B6B;
+    font-weight: bold;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease; /* Removed transform */
+}
+
+.custom-login-btn:hover {
+    background-color: #EE4E4E;
+    border-color: #EE4E4E;
+    /* Removed: transform: translateY(-2px); */
+    box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);
+}
+
+.custom-signup-btn,
+.custom-logout-btn {
+    border-color: #FF6B6B;
+    color: #FF6B6B;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease; /* Removed transform */
+}
+
+.custom-signup-btn:hover,
+.custom-logout-btn:hover {
+    background-color: #FF6B6B;
+    color: #fff;
+    /* Removed: transform: translateY(-2px); */
+    box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 991.98px) { /* Applies to Bootstrap's lg breakpoint and smaller */
+    .app-navbar .navbar-nav {
+        text-align: center; /* Center align items in collapsed menu */
+        margin-top: 1rem;
+    }
+
+    .app-nav-links .nav-link-custom,
+    .user-info {
+        margin-right: 0 !important; /* Remove horizontal margins */
+        margin-bottom: 0.5rem; /* Add vertical spacing */
+        width: 100%; /* Make links take full width */
+        justify-content: center; /* Center content in links */
+    }
+
+    .app-nav-links .nav-link-custom::after {
+        display: none; /* Hide underline on collapsed menu (as it might look strange full width) */
+    }
+
+    /* Override active state for collapsed menu if you want no underline on mobile */
+    .app-nav-links .nav-link-custom.active::after {
+        width: 0; /* No permanent underline on collapsed menu too */
+    }
+
+
+    .custom-login-btn,
+    .custom-signup-btn,
+    .custom-logout-btn {
+        width: calc(100% - 2rem); /* Make buttons take full width minus container padding */
+        margin-left: 1rem !important;
+        margin-right: 1rem !important;
+        margin-bottom: 0.5rem;
+    }
+
+    .navbar-brand-text {
+        font-size: 1.25rem; /* Smaller font for brand on small screens */
+    }
+}

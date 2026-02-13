@@ -1,0 +1,85 @@
+.car-card {
+  border-radius: 10px;
+  overflow: hidden; /* Ensures anything outside the rounded corners is clipped */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Softer initial shadow */
+}
+
+.car-card:hover {
+  transform: translateY(-8px); /* More pronounced lift effect */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
+
+.card-image-container {
+  width: 100%;
+  padding-top: 60%; /* This creates a 16:9 aspect ratio (height is 60% of width) */
+  position: relative;
+  overflow: hidden; /* Important for containing the image */
+  background-color: #e9ecef; /* Placeholder background */
+}
+
+.card-img-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* This is the magic: covers the area, crops if necessary */
+  object-position: center; /* Centers the image within the container */
+}
+
+.car-card .card-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Pushes button to the bottom */
+}
+
+.car-card .card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #343a40;
+  margin-bottom: 0.75rem;
+}
+
+.car-card .card-text {
+  font-size: 0.95rem;
+  color: #6c757d;
+  line-height: 1.6;
+  flex-grow: 1; /* Allows text to take up available space */
+}
+
+.car-card .card-text strong {
+  color: #495057;
+}
+
+.car-card .btn-danger {
+  background-color: #E03A3E;
+  border-color: #E03A3E;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+.car-card .btn-danger:hover {
+  background-color: #c02d31;
+  border-color: #c02d31;
+  transform: translateY(-2px);
+}
+
+
+/* ... existing code ... */
+
+/* Animation for cards */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ... rest of the existing CarCard.css ... */

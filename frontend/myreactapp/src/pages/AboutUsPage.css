@@ -1,0 +1,17 @@
+/* AboutUsPage.css */
+.about-us-page {
+  background: linear-gradient(135deg, #f8f9fa 0%, #88a5c2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.about-us-card {
+  border-radius: 15px;
+  overflow: hidden;
+}
+/* Red to light gray gradient */
+/* 
+Gradient: The linear-gradient rule creates a beautiful color transition from your accent red to a light gray, which makes the page visually engaging.
+
+Layout: The display: flex and align-items: center rules ensure the content is vertically centered on the page for a clean, focused look. */
